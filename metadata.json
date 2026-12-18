@@ -1,0 +1,6 @@
+{
+  "name": "ClothYield",
+  "description": "Intelligent Textile Offcut Optimisation & Complete Bag Kit Recovery System",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
